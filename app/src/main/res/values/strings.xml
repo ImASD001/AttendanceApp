@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Attendance &amp; Work Log</string>
+    <string name="tab_today">Today</string>
+    <string name="tab_balance">Balance</string>
+    <string name="tab_history">History</string>
+    <string name="tab_profile">Profile</string>
+    <string name="kicker_available_days">AVAILABLE DAYS</string>
+    <string name="kicker_your_requests">YOUR REQUESTS</string>
+    <string name="kicker_account">ACCOUNT</string>
+    <string name="title_leave_balance">Leave balance</string>
+    <string name="title_leave_history">Leave history</string>
+    <string name="title_profile">Profile</string>
+    <string name="greeting_hello">Hello,</string>
+    <string name="workday_title">Workday</string>
+    <string name="action_check_in">Check in</string>
+    <string name="action_check_out">Check out</string>
+    <string name="action_toggle_theme">Toggle theme</string>
+    <string name="action_open_calendar">Open monthly calendar</string>
+    <string name="action_close">Close</string>
+    <string name="action_back">Back</string>
+    <string name="action_save">Save</string>
+    <string name="action_update">Update</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_clear_day">Clear day</string>
+    <string name="action_entry_leave">+ Entry Leave</string>
+    <string name="action_enter_leave">Enter Leave</string>
+    <string name="section_this_week">THIS WEEK</string>
+    <string name="section_your_snapshot">YOUR SNAPSHOT</string>
+    <string name="section_looking_good">Looking good</string>
+    <string name="section_workspace">WORKSPACE</string>
+    <string name="offline_banner">Offline · Changes are saved locally</string>
+</resources>

@@ -1,27 +1,20 @@
-# Attendance & Work Log (Android, iOS & PWA)
+# Attendance & Work Log
 
-Attendance tracker, GPS check-in/check-out, leave balance manager, and daily work log built with React, Vite, Supabase, and Capacitor for native Android and iOS apps.
+Native Android application built with Kotlin, Jetpack Compose, and Material Design 3 for daily attendance tracking, biometric-protected GPS check-ins, leave balance management, and work logging.
 
-## Native Mobile Features
-- **Capacitor Native Projects**: Ready-to-build native projects in `android/` (Android Studio / Gradle) and `ios/` (Xcode / Swift Package Manager).
-- **Native GPS Check-In**: Uses `@capacitor/geolocation` with native iOS and Android location permissions (`NSLocationWhenInUseUsageDescription`, `ACCESS_FINE_LOCATION`).
-- **Native Haptics**: Uses `@capacitor/haptics` (iOS Taptic Engine & Android haptics) with Web Vibration fallback.
-- **Native Share & Export**: Exports monthly CSV reports and JSON backups via the native iOS/Android Share Sheet (`@capacitor/filesystem` + `@capacitor/share`).
-- **Hardware Back Button & Safe Areas**: Android hardware back button closes open sheets/modals before minimizing, and layouts respect iOS Dynamic Island/notch and home indicator safe areas (`env(safe-area-inset-*)`).
-- **Installable Offline PWA**: Full `vite-plugin-pwa` manifest, offline service worker precaching, in-app Android/iOS install prompts, and live offline indicator.
+## Features
 
-## Development & Building
+- **Today Workspace**: Live shift timer with 8-hour workday progress, one-tap biometric-protected GPS check-in and check-out, scrollable 63-day date strip, weekly work hours snapshot, and daily project/work logs.
+- **Calendar & Day Editor**: Full month calendar grid with fixed week-off rules (Sundays + 1st & 3rd Saturdays), public holidays, half-day toggles, quick note reuse chips, and multi-date leave entry.
+- **Leave Balances & History**: Automatic tracking of Comp-Off, Paid Leave, Sick Leave (with 3-consecutive-day cap and quarterly +3 PL/SL accrual), and Unpaid Leave, complete with progress rings and filterable leave history.
+- **Offline-First Storage & Backup**: Local persistence via Jetpack DataStore, JSON backup/restore via Storage Access Framework, and CSV/JSON export via Android Share Sheet.
+- **Optional Cloud Sync & Admin Panel**: Supports Supabase authentication (Username + 4-digit MPIN), real-time cloud sync, and an admin management panel when `VITE_SUPABASE_URL`, `VITE_SUPABASE_ANON_KEY`, and `VITE_ADMIN_EMAILS` are configured in the AI Studio Secrets panel.
+- **Personalization**: Light and dark sage/forest themes with customizable accent hue slider and Manrope typography.
 
-```bash
-# Run web dev server
-npm run dev
+## Configuration
 
-# Build web bundle and sync both Android & iOS native projects
-npm run cap:sync
+The app runs in local offline-first mode out of the box. To enable Supabase cloud sync and the Admin Panel, configure the following variables in the **Secrets panel in AI Studio**:
 
-# Open native Android project in Android Studio
-npm run cap:android
-
-# Open native iOS project in Xcode (requires macOS)
-npm run cap:ios
-```
+- `VITE_SUPABASE_URL`
+- `VITE_SUPABASE_ANON_KEY`
+- `VITE_ADMIN_EMAILS`
