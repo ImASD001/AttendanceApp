@@ -1,0 +1,40 @@
+{
+	"appId": "com.attendance.worklog",
+	"appName": "Attendance & Work Log",
+	"webDir": "dist",
+	"server": {
+		"androidScheme": "https",
+		"iosScheme": "capacitor"
+	},
+	"ios": {
+		"contentInset": "automatic",
+		"backgroundColor": "#f6f7f4",
+		"preferredContentMode": "mobile"
+	},
+	"android": {
+		"backgroundColor": "#f6f7f4",
+		"allowMixedContent": false,
+		"captureInput": true
+	},
+	"plugins": {
+		"SplashScreen": {
+			"launchShowDuration": 1200,
+			"launchAutoHide": true,
+			"backgroundColor": "#173023",
+			"androidSplashResourceName": "splash",
+			"androidScaleType": "CENTER_CROP",
+			"showSpinner": false,
+			"splashFullScreen": true,
+			"splashImmersive": true
+		},
+		"StatusBar": {
+			"style": "LIGHT",
+			"backgroundColor": "#f6f7f4",
+			"overlaysWebView": false
+		},
+		"Keyboard": {
+			"resize": "body",
+			"resizeOnFullScreen": true
+		}
+	}
+}

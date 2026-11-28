@@ -1,11 +1,27 @@
-<div align="center">
+# Attendance & Work Log (Android, iOS & PWA)
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Attendance tracker, GPS check-in/check-out, leave balance manager, and daily work log built with React, Vite, Supabase, and Capacitor for native Android and iOS apps.
 
-  <h1>Built with AI Studio</h2>
+## Native Mobile Features
+- **Capacitor Native Projects**: Ready-to-build native projects in `android/` (Android Studio / Gradle) and `ios/` (Xcode / Swift Package Manager).
+- **Native GPS Check-In**: Uses `@capacitor/geolocation` with native iOS and Android location permissions (`NSLocationWhenInUseUsageDescription`, `ACCESS_FINE_LOCATION`).
+- **Native Haptics**: Uses `@capacitor/haptics` (iOS Taptic Engine & Android haptics) with Web Vibration fallback.
+- **Native Share & Export**: Exports monthly CSV reports and JSON backups via the native iOS/Android Share Sheet (`@capacitor/filesystem` + `@capacitor/share`).
+- **Hardware Back Button & Safe Areas**: Android hardware back button closes open sheets/modals before minimizing, and layouts respect iOS Dynamic Island/notch and home indicator safe areas (`env(safe-area-inset-*)`).
+- **Installable Offline PWA**: Full `vite-plugin-pwa` manifest, offline service worker precaching, in-app Android/iOS install prompts, and live offline indicator.
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## Development & Building
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+```bash
+# Run web dev server
+npm run dev
 
-</div>
+# Build web bundle and sync both Android & iOS native projects
+npm run cap:sync
+
+# Open native Android project in Android Studio
+npm run cap:android
+
+# Open native iOS project in Xcode (requires macOS)
+npm run cap:ios
+```
